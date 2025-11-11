@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re:Connect｜いらないものを必要な人へ届けるリユースサービス</title>
+    <meta name="description" content="Re:Connectは、いらないものを必要な人へ届ける優しいリユースサービスです。">
+    <style>
+        body {
+            font-family: "Hiragino Sans", sans-serif;
+            margin: 0;
+            background: #faf7f0;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* ナビゲーション */
+        nav {
+            background: #fff8ec;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+            border-bottom: 1px solid #f0e0b5;
+        }
+        nav a {
+            color: #444;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #d59d2a;
+        }
+
+        header {
+            background: #f8d9a0;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        section {
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .box {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+        }
+        h2 {
+            margin-top: 0;
+            color: #444;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #f8d9a0;
+            color: #333;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+        .btn:hover {
+            background: #f2c974;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+            color: #888;
+            border-top: 1px solid #eee;
+            margin-top: 40px;
+        }
+
+        /* スマホ対応 */
+        @media (max-width: 600px) {
+            nav {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            h1 {
+                font-size: 26px;
+            }
+            .box {
+                padding: 18px;
+            }
+            .btn {
+                display: block;
+                width: 100%;
+                text-align: center;
+                box-sizing: border-box;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#service">サービス内容</a>
+    <a href="#target">こんな方に</a>
+    <a href="#price">料金</a>
+    <a href="#contact">お問い合わせ</a>
+</nav>
+
+<header>
+    <h1>Re:Connect</h1>
+    <p>いらないものを、必要な人へ。</p>
+</header>
+
+<section>
+    <div class="box" id="service">
+        <h2>📦 サービス内容</h2>
+        <p>おうちに眠っている「使っていない物」をお預かりし、必要としている人へ届けるサービスです。</p>
+        <ul>
+            <li>不用品の引き取り</li>
+            <li>簡単な清掃・仕分け</li>
+            <li>必要な人へのお届け</li>
+        </ul>
+    </div>
+
+    <div class="box" id="target">
+        <h2>🌱 こんな方にピッタリ</h2>
+        <ul>
+            <li>メルカリに出すのが面倒な人</li>
+            <li>捨てるのはもったいないと思う人</li>
+            <li>片付けても物が減らない人</li>
+        </ul>
+    </div>
+
+    <div class="box" id="price">
+        <h2>💰 料金</h2>
+        <p>● 引き取り…<strong>無料（地域限定）</strong><br>
+           ● 作業費…<strong>500〜1,500円</strong><br>
+           ● 発送が必要な場合…<strong>実費のみ</strong></p>
+    </div>
+
+    <div class="box" id="contact">
+        <h2>📩 お問い合わせ</h2>
+        <p>LINE・Instagram・メールなど、あなたの好きな連絡手段でお問い合わせいただけます。</p>
+        <a href="https://lin.ee/XXXX" class="btn">LINEで相談する</a>
+    </div>
+</section>
+
+<footer>
+    © 2025 Re:Connect
+</footer>
+
+</body>
+</html>
+
